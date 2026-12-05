@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ScreenHijack" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#FF1a1a1a</item>
+        <item name="android:statusBarColor">#FF000000</item>
+    </style>
+</resources>

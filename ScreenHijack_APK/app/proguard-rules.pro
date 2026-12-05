@@ -1,0 +1,2 @@
+-keep class com.screenhijack.agent.** { *; }
+-dontwarn com.screenhijack.agent.**
